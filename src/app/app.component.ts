@@ -1,4 +1,6 @@
-import { Component, HostListener, OnInit } from '@angular/core';
+import { Component, HostListener, OnInit, inject, PLATFORM_ID } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
+
 import { NavbarComponent } from './shared/components/navbar/navbar.component';
 import { HeroComponent } from './features/hero/hero.component';
 import { BrandsComponent } from './features/brands/brands.component';
@@ -27,39 +29,48 @@ import { FooterComponent } from './features/footer/footer.component';
     TestimonialsComponent,
     FaqComponent,
     CtaComponent,
-    FooterComponent
+    FooterComponent,
   ],
   templateUrl: './app.component.html',
-  styleUrl: './app.component.css'
+  styleUrl: './app.component.css',
 })
 export class AppComponent implements OnInit {
+  private platformId = inject(PLATFORM_ID);
+  private isBrowser = isPlatformBrowser(this.platformId);
+
   isAtBottom = false;
 
   ngOnInit(): void {
+    if (!this.isBrowser) return;
     this.updateScrollState();
   }
 
   @HostListener('window:scroll')
   onWindowScroll(): void {
+    if (!this.isBrowser) return;
     this.updateScrollState();
   }
 
   togglePageEdge(): void {
+    if (!this.isBrowser) return;
+
     if (this.isAtBottom) {
       window.scrollTo({
         top: 0,
-        behavior: 'smooth'
+        behavior: 'smooth',
       });
       return;
     }
 
     document.getElementById('final')?.scrollIntoView({
       behavior: 'smooth',
-      block: 'start'
+      block: 'start',
     });
   }
 
   private updateScrollState(): void {
+    if (!this.isBrowser) return;
+
     const doc = document.documentElement;
     const scrollTop = window.scrollY || doc.scrollTop || 0;
     const maxScroll = Math.max(doc.scrollHeight - window.innerHeight, 0);
