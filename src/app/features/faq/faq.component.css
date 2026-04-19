@@ -1,0 +1,28 @@
+.faq-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.faq-list details {
+  padding: 1.25rem 1.4rem;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.faq-list summary {
+  cursor: pointer;
+  color: #f8fafc;
+  font-weight: 600;
+  list-style: none;
+}
+
+.faq-list summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-list p {
+  color: #cbd5e1;
+  line-height: 1.8;
+  margin: 1rem 0 0;
+}

@@ -1,0 +1,7 @@
+<section class="stats container section-spacing">
+  <div class="stats-grid">
+    @for (metric of metrics; track metric. label) {
+      <app-metric-card [value]="metric.value" [label]="metric.label"></app-metric-card>
+    }
+  </div>
+</section>

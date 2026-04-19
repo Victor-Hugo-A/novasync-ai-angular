@@ -1,0 +1,108 @@
+:root {
+  color-scheme: dark;
+  --bg-primary: #050816;
+  --bg-secondary: #0b1220;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-soft: rgba(255,255,255,0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(124,58,237,0.12), transparent 25%),
+    radial-gradient(circle at right center, rgba(34,211,238,0.09), transparent 20%),
+    linear-gradient(180deg, #050816 0%, #09111d 100%);
+  color: var(--text-primary);
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.container {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.section-spacing {
+  padding-block: clamp(72px, 8vw, 104px);
+}
+
+section[id] {
+  scroll-margin-top: 116px;
+}
+
+#top,
+#final {
+  scroll-margin-top: 116px;
+}
+
+.reveal-init {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.reveal-active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+:focus-visible {
+  outline: 2px solid #22d3ee;
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .container {
+    width: min(100% - 24px, 1180px);
+  }
+
+  .section-spacing {
+    padding-block: 64px;
+  }
+
+  section[id] {
+    scroll-margin-top: 92px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal-init,
+  .reveal-active {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

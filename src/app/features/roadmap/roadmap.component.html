@@ -1,0 +1,16 @@
+<section class="roadmap container section-spacing">
+  <app-section-header
+    eyebrow="Workflow"
+    title="Structured like a real product presentation"
+    description="The narrative flow helps recruiters see strategy, visual hierarchy, UX care and engineering consistency."
+  ></app-section-header>
+
+  <div class="timeline">
+    @for (step of steps; track step) {
+      <div class="timeline-item">
+        <span class="dot"></span>
+        <p>{{ step }}</p>
+      </div>
+    }
+  </div>
+</section>

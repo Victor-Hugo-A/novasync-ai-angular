@@ -1,0 +1,48 @@
+<header class="navbar-wrap">
+  <nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="NovaSync AI home" (click)="closeMenu()">
+      <span class="brand-dot"></span>
+      <strong>NovaSync AI</strong>
+    </a>
+
+    <ul class="nav-links desktop-links">
+      @for (link of links; track link.label) {
+        <li>
+          <a [href]="link.href">{{ link.label }}</a>
+        </li>
+      }
+    </ul>
+
+    <div class="nav-cta desktop-cta">
+      <app-premium-button label="Book a Demo" href="#cta"></app-premium-button>
+    </div>
+
+    <button
+      type="button"
+      class="menu-toggle"
+      aria-label="Open navigation menu"
+      [attr.aria-expanded]="isMenuOpen"
+      (click)="toggleMenu()"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  @if (isMenuOpen) {
+    <div class="mobile-menu container">
+      <ul class="mobile-links">
+        @for (link of links; track link.label) {
+          <li>
+            <a [href]="link.href" (click)="closeMenu()">{{ link.label }}</a>
+          </li>
+        }
+      </ul>
+
+      <div class="mobile-cta">
+        <app-premium-button label="Book a Demo" href="#cta"></app-premium-button>
+      </div>
+    </div>
+  }
+</header>

@@ -1,0 +1,32 @@
+.footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 4rem;
+  padding-bottom: 2rem;
+  color: #94a3b8;
+}
+
+.footer strong {
+  color: #f8fafc;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer-meta {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    flex-direction: column;
+  }
+}

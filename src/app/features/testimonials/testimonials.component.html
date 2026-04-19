@@ -1,0 +1,16 @@
+<section class="testimonials container section-spacing">
+  <app-section-header
+    eyebrow="Project Value"
+    title="What this project demonstrates"
+    description="A portfolio-focused front-end case study built to showcase design quality, Angular architecture and product thinking."
+  ></app-section-header>
+
+  <div class="testimonials-grid">
+    @for (item of testimonials; track item.author) {
+      <article>
+        <p>“{{ item.quote }}”</p>
+        <span>{{ item.author }}</span>
+      </article>
+    }
+  </div>
+</section>

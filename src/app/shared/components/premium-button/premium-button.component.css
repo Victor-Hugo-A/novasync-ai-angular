@@ -1,0 +1,33 @@
+.premium-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 54px;
+  padding: 0.95rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.12);
+  color: #f8fafc;
+  text-decoration: none;
+  background: linear-gradient(135deg, rgba(124,58,237,0.95), rgba(34,211,238,0.9));
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease, opacity 180ms ease, border-color 180ms ease;
+  box-shadow: 0 10px 35px rgba(34,211,238,0.18);
+}
+
+.premium-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 40px rgba(124,58,237,0.22);
+}
+
+.premium-btn.secondary {
+  background: rgba(255,255,255,0.04);
+  backdrop-filter: blur(16px);
+}
+
+.premium-btn:focus-visible {
+  outline: 2px solid #22d3ee;
+  outline-offset: 3px;
+}

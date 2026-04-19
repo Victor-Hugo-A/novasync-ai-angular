@@ -1,0 +1,16 @@
+<section class="faq container section-spacing" id="faq">
+  <app-section-header
+    eyebrow="FAQ"
+    title="Answers that reinforce technical and visual intent"
+    description="This section helps the project feel complete, strategic and closer to a real product website."
+  ></app-section-header>
+
+  <div class="faq-list">
+    @for (item of faqs; track item. question) {
+      <details>
+        <summary>{{ item.question }}</summary>
+        <p>{{ item.answer }}</p>
+      </details>
+    }
+  </div>
+</section>

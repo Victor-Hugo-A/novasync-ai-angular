@@ -1,0 +1,30 @@
+.section-header {
+  max-width: 760px;
+  margin-bottom: 2rem;
+}
+
+.eyebrow {
+  display: inline-flex;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #22d3ee;
+  font-size: 0.82rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: clamp(2.4rem, 4vw, 4.2rem);
+  line-height: 1.02;
+  margin: 0 0 1rem;
+  color: #f8fafc;
+  max-width: 12ch;
+}
+
+p {
+  color: #94a3b8;
+  margin: 0;
+  line-height: 1.8;
+  max-width: 42rem;
+}

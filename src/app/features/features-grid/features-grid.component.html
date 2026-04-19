@@ -1,0 +1,17 @@
+<section class="features container section-spacing" id="features">
+  <app-section-header
+    eyebrow="Capabilities"
+    title="A front-end system crafted for premium perception"
+    description="Every section is designed to communicate sophistication, technical maturity and product vision."
+  ></app-section-header>
+
+  <div class="features-grid">
+    @for (feature of features; track feature.title) {
+      <app-feature-card
+        [tag]="feature.tag"
+        [title]="feature.title"
+        [description]="feature.description"
+      ></app-feature-card>
+    }
+  </div>
+</section>

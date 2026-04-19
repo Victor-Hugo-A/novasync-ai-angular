@@ -1,0 +1,19 @@
+@if (href) {
+  <a
+    class="premium-btn"
+    [class.secondary]="variant === 'secondary'"
+    [href]="href"
+    [attr.aria-label]="ariaLabel || label"
+  >
+    <span>{{ label }}</span>
+  </a>
+} @else {
+  <button
+    type="button"
+    class="premium-btn"
+    [class.secondary]="variant === 'secondary'"
+    [attr.aria-label]="ariaLabel || label"
+  >
+    <span>{{ label }}</span>
+  </button>
+}

@@ -1,0 +1,31 @@
+.feature-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 24px;
+  padding: 1.5rem;
+  backdrop-filter: blur(14px);
+  transition: transform 180ms ease, border-color 180ms ease;
+  min-height: 220px;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(34,211,238,0.35);
+}
+
+.tag {
+  color: #22d3ee;
+  font-size: 0.85rem;
+}
+
+h3 {
+  color: #f8fafc;
+  margin: 1rem 0 0.75rem;
+  font-size: 1.2rem;
+}
+
+p {
+  color: #94a3b8;
+  line-height: 1.7;
+  margin: 0;
+}

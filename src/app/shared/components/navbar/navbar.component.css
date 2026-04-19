@@ -1,0 +1,124 @@
+.navbar-wrap {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  padding-top: 16px;
+  padding-bottom: 8px;
+  background: linear-gradient(180deg, rgba(5, 8, 22, 0.88), rgba(5, 8, 22, 0.32), transparent);
+  backdrop-filter: blur(8px);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 76px;
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  background: rgba(8, 15, 28, 0.72);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  text-decoration: none;
+  color: #f8fafc;
+  white-space: nowrap;
+}
+
+.brand-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed, #22d3ee);
+  box-shadow: 0 0 18px rgba(34,211,238,0.45);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-links a,
+.mobile-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 160ms ease, opacity 160ms ease;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible,
+.mobile-links a:hover,
+.mobile-links a:focus-visible {
+  color: #22d3ee;
+}
+
+.menu-toggle {
+  display: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.04);
+  cursor: pointer;
+  padding: 0;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  margin: 4px auto;
+  background: #f8fafc;
+  border-radius: 999px;
+}
+
+.mobile-menu {
+  margin-top: 10px;
+  padding: 1rem;
+  border-radius: 24px;
+  background: rgba(8, 15, 28, 0.88);
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+}
+
+.mobile-links {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: grid;
+  gap: 0.25rem;
+}
+
+.mobile-links a {
+  width: 100%;
+  min-height: 44px;
+}
+
+.mobile-cta {
+  display: flex;
+}
+
+@media (max-width: 900px) {
+  .desktop-links,
+  .desktop-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-block;
+  }
+}
